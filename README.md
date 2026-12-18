@@ -116,6 +116,8 @@
       <img src="https://img.shields.io/badge/-Linux-2b2b2b?style=flat-square&logo=linux&logoColor=white" alt="Linux">
       <img src="https://img.shields.io/badge/-Git-2b2b2b?style=flat-square&logo=git&logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/-GitHub-2b2b2b?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+      <img src="https://img.shields.io/badge/-GitLab-2b2b2b?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab">
+      <img src="https://img.shields.io/badge/-Bitbucket-2b2b2b?style=flat-square&logo=bitbucket&logoColor=white" alt="Bitbucket">
     </td>
   </tr>
 </table>
