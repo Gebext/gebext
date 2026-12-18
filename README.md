@@ -3,12 +3,13 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0a0a0a,100:3d3d3d&text=Gibran%20Khalilullah&fontColor=ffffff&fontSize=40&fontAlignY=42&desc=End-to-End%20Software%20Engineer%20in%20the%20making&descSize=15&descAlignY=64&descColor=bdbdbd" alt="Gibran Khalilullah" width="100%">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=8B949E&center=true&vCenter=true&width=520&height=30&lines=Full-stack+development;Scalable+systems+%26+clean+architecture;Cloud-native+exploration" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1200&color=8B949E&center=true&vCenter=true&width=520&height=30&lines=Full-stack+development;Cloud+computing+%26+data+processing;AI+%26+Retrieval-Augmented+Generation" alt="Typing SVG" />
 </a>
 
 <br><br>
 
 [![About](https://img.shields.io/badge/ABOUT-2b2b2b?style=for-the-badge)](#about)
+[![Interests](https://img.shields.io/badge/INTERESTS-2b2b2b?style=for-the-badge)](#interests)
 [![Stack](https://img.shields.io/badge/STACK-2b2b2b?style=for-the-badge)](#tech-stack)
 [![Projects](https://img.shields.io/badge/PROJECTS-2b2b2b?style=for-the-badge)](#featured-projects)
 [![Stats](https://img.shields.io/badge/STATS-2b2b2b?style=for-the-badge)](#github-stats)
@@ -24,7 +25,7 @@
   <tr>
     <td width="60%" valign="top">
       <h4>Profile</h4>
-      <p>I build things end to end: from database schema and API design to the interface people actually touch. Currently sharpening fundamentals in algorithms, networking, and system design while shipping real projects on the side.</p>
+      <p>I build things end to end: from database schema and API design to the interface people actually touch. Beyond web development, I am drawn to cloud computing, electronic data processing, AI, and RAG: building systems that move data reliably and make it useful. Currently sharpening fundamentals in algorithms, networking, and system design while shipping real projects on the side.</p>
       <sub><b>Education</b> &nbsp;Informatics, Telkom University Surabaya</sub>
     </td>
     <td width="40%" valign="top">
@@ -32,9 +33,34 @@
       <table>
         <tr><td><sub>ROLE</sub></td><td>Full-stack developer</td></tr>
         <tr><td><sub>BASE</sub></td><td>Surabaya, Indonesia</td></tr>
-        <tr><td><sub>FOCUS</sub></td><td>Scalable systems, cloud-native</td></tr>
+        <tr><td><sub>FOCUS</sub></td><td>Cloud, data processing, AI &amp; RAG</td></tr>
         <tr><td><sub>OPEN TO</sub></td><td>Freelance, collaboration</td></tr>
       </table>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## Interests
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h4>Cloud Computing</h4>
+      <sub>Designing and deploying scalable, cloud-native systems.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <h4>Electronic Data Processing</h4>
+      <sub>Collecting, cleaning, and transforming data into reliable information.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <h4>Artificial Intelligence</h4>
+      <sub>Machine learning and intelligent applications.</sub>
+    </td>
+    <td width="25%" valign="top">
+      <h4>RAG</h4>
+      <sub>Retrieval-Augmented Generation: grounding LLMs in real data.</sub>
     </td>
   </tr>
 </table>
@@ -73,6 +99,15 @@
     <td><sub>DATABASE</sub></td>
     <td>
       <img src="https://img.shields.io/badge/-MySQL-2b2b2b?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+    </td>
+  </tr>
+  <tr>
+    <td><sub>DATA &amp; AI</sub></td>
+    <td>
+      <img src="https://img.shields.io/badge/-scikit--learn-2b2b2b?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+      <img src="https://img.shields.io/badge/-statsmodels-2b2b2b?style=flat-square" alt="statsmodels">
+      <img src="https://img.shields.io/badge/-Jupyter-2b2b2b?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+      <img src="https://img.shields.io/badge/-Google%20Colab-2b2b2b?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab">
     </td>
   </tr>
   <tr>
